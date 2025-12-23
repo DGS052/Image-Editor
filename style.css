@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+html {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: var(--bg-primary-color);
+    color: var(--text-primary-color);
+}
+
+
+
+main {
+    width: 100%;
+
+}
+
+main section {
+    width: 100%;
+    padding: var(--padding-2xl);
+    display: flex;
+    gap: var(--gutter-lg);
+}
+
+.btn {
+    padding: var(--padding-sm) var(--padding-lg);
+    border: none;
+    outline: none;
+    border-radius: var(--border-radius-md);
+    background-color: #ffffff;
+    color: var(--bg-primary-color);
+    cursor: pointer;
+    font-size: var(--font-size-md);
+    font-weight: 500;
+}
+
+#reset-btn {
+    background-color: var(--bg-danger-color);
+    color: var(--text-primary-color);
+}
+
+#download-btn {
+    background-color: var(--bg-success-color);
+    color: var(--text-primary-color);
+}
+
+main section .left {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gutter-lg);
+    width: 70%;
+}
+
+.btns {
+    display: flex;
+    gap: var(--gutter-md);
+}
+
+main section .right {
+    width: 30%;
+    background-color: var(--bg-secondary-color);
+    padding: var(--padding-lg);
+    border-radius: var(--border-radius-lg);
+}
+
+
+main section .top {
+    display: flex;
+    align-items: center;
+    gap: var(--gutter-md);
+}
+
+main section .bottom {
+    background-color: var(--bg-secondary-color);
+    width: 100%;
+    padding: var(--padding-2xl);
+    aspect-ratio: 5/3;
+    border-radius: var(--border-radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main section .bottom .placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.6;
+    gap: var(--gutter-md)
+}
+
+main section .bottom .placeholder i {
+    font-size: 10rem;
+}
+
+main section .bottom .placeholder p {
+    font-size: var(--font-size-lg);
+}
+
+main section .right {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gutter-md);
+}
+
+
+main section .right .filters {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gutter-md);
+}
+
+main section .right h2 {
+    font-size: var(--font-size-lg);
+    font-weight: 500;
+    margin-bottom: var(--margin-md);
+}
+
+
+main section .right .filter {
+    width: 100%;
+}
+
+main section .right .filters p {
+    font-size: var(--font-size-md);
+    margin-bottom: var(--margin-sm);
+}
+
+main section .right .filters input {
+    width: 100%;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 4px;
+    /* Slightly thicker than 2px for visibility, but looking like a line */
+    background: #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: var(--margin-md);
+}
+
+main section .right .filters input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #ff0000;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-top: -8px;
+    /* Center thumb on 4px track */
+}
+
+canvas {
+    max-width: 90%;
+    max-height: 80vh;
+    display: none;
+}
